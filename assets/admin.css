@@ -1,0 +1,152 @@
+.lenora-sec__intro {
+	max-width: 900px;
+	margin: 16px 0;
+}
+
+.lenora-sec__progress {
+	max-width: 600px;
+}
+
+.lenora-sec__bar {
+	height: 10px;
+	overflow: hidden;
+	border-radius: 5px;
+	background: #dcdcde;
+}
+
+.lenora-sec__bar span {
+	display: block;
+	width: 0;
+	height: 100%;
+	background: #2271b1;
+	transition: width 0.3s;
+}
+
+.lenora-sec__summary {
+	max-width: 900px;
+	margin: 16px 0;
+	padding: 14px 16px;
+	border-left: 4px solid #d63638;
+	background: #fff;
+}
+
+.lenora-sec__summary.is-good {
+	border-left-color: #00a32a;
+}
+
+.lenora-sec__count {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+}
+
+.lenora-sec__count.is-high {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+.lenora-sec__count.is-medium {
+	background: #fcf9e8;
+	color: #8a6d00;
+}
+
+.lenora-sec__count.is-low {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.lenora-sec__group {
+	margin-top: 24px;
+}
+
+.lenora-sec__group.is-high {
+	color: #b32d2e;
+}
+
+.lenora-sec__list {
+	max-width: 900px;
+	margin: 0;
+}
+
+.lenora-sec__item {
+	margin: 0 0 8px;
+	padding: 10px 14px;
+	border-left: 4px solid #dcdcde;
+	background: #fff;
+}
+
+.lenora-sec__item.is-high {
+	border-left-color: #d63638;
+}
+
+.lenora-sec__item.is-medium {
+	border-left-color: #dba617;
+}
+
+.lenora-sec__title {
+	font-weight: 600;
+}
+
+.lenora-sec__detail {
+	margin: 4px 0 0 24px;
+	color: #50575e;
+}
+
+.lenora-sec__manual {
+	color: #8a6d00;
+}
+
+.lenora-sec__log {
+	max-width: 900px;
+}
+
+.lenora-sec__log .is-ok::marker {
+	color: #00a32a;
+}
+
+.lenora-sec__log .is-failed {
+	color: #b32d2e;
+}
+
+.lenora-sec__card {
+	max-width: 720px;
+	margin: 16px 0;
+	padding: 4px 20px 8px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.lenora-sec__switch .description {
+	margin-left: 24px;
+}
+
+.lenora-sec__unlocked {
+	color: #8a6d00;
+	font-weight: 600;
+}
+
+.lenora-sec__type {
+	display: inline-block;
+	min-width: 60px;
+	color: #50575e;
+	font-size: 12px;
+	text-transform: uppercase;
+}
+
+.lenora-sec__type.is-alert {
+	color: #b32d2e;
+}
+
+.lenora-sec__auto {
+	border-left: 4px solid #2271b1;
+}
+
+.lenora-sec__auto .lenora-sec__bar span {
+	transition: width 0.6s ease;
+}
+
+.lenora-sec__done {
+	border-left: 4px solid #00a32a;
+}
